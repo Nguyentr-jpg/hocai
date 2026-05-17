@@ -9,28 +9,40 @@ export default function AboutPage() {
         <h1 className="text-3xl font-extrabold mb-4">Về HọcAI</h1>
         <div className="space-y-4 text-slate-700 leading-relaxed">
           <p>
-            HọcAI là khóa học miễn phí 30 ngày, đưa bạn từ con số 0 đến hiểu và
+            HọcAI là lộ trình học AI miễn phí, đưa bạn từ con số 0 đến hiểu và
             áp dụng được AI/Machine Learning cơ bản.
           </p>
-          <h2 className="text-xl font-bold mt-6">Cấu trúc khóa học</h2>
+          <div className="bg-brand-50 border border-brand-200 rounded-xl p-4">
+            <b className="text-brand-900">🐢 Học theo nhịp của bạn</b>
+            <p className="text-sm mt-1">
+              30 bài học không có nghĩa là phải xong trong 30 ngày. Học 1 bài
+              mỗi tuần, mỗi 2 tuần, hay bất cứ khi nào rảnh đều được. Nhồi nhét
+              không hiệu quả - cứ thong thả, hiểu chắc rồi đi tiếp.
+            </p>
+            <p className="text-sm mt-2">
+              Sau khi xong 30 bài đầu, sẽ có thêm các bài nâng cao được bổ sung
+              dần.
+            </p>
+          </div>
+          <h2 className="text-xl font-bold mt-6">Cấu trúc lộ trình</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li>
-              <b>Tuần 1</b> - Nhập môn AI: định nghĩa, toán nền, quy trình ML
+              <b>Phần 1</b> - Nhập môn AI: định nghĩa, toán nền, quy trình ML
             </li>
             <li>
-              <b>Tuần 2</b> - Python & Dữ liệu: NumPy, Pandas, trực quan hóa
+              <b>Phần 2</b> - Python & Dữ liệu: NumPy, Pandas, trực quan hóa
             </li>
             <li>
-              <b>Tuần 3</b> - Học có giám sát: hồi quy, phân loại, cây
+              <b>Phần 3</b> - Học có giám sát: hồi quy, phân loại, cây
             </li>
             <li>
-              <b>Tuần 4</b> - Unsupervised & Neural Network
+              <b>Phần 4</b> - Unsupervised & Neural Network
             </li>
             <li>
-              <b>Tuần 5</b> - Deep Learning: CNN, RNN, Transformer
+              <b>Phần 5</b> - Deep Learning: CNN, RNN, Transformer
             </li>
             <li>
-              <b>Tuần 6</b> - Ứng dụng: LLM, RAG, Agent, deploy
+              <b>Phần 6</b> - Ứng dụng: LLM, RAG, Agent, deploy
             </li>
           </ul>
           <h2 className="text-xl font-bold mt-6">Mỗi bài học gồm</h2>

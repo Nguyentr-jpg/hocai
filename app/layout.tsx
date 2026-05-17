@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "HọcAI - Khóa học AI 30 ngày",
+  title: "HọcAI - Lộ trình học AI từ cơ bản",
   description:
-    "Khóa học AI từ cơ bản đến nâng cao trong 30 ngày. Mỗi bài 30 phút gồm video, trắc nghiệm và bài tập thực hành.",
+    "Lộ trình học AI từ cơ bản. 30 bài học đầu tiên, mỗi bài 30 phút - học theo nhịp của bạn. Có video, trắc nghiệm và bài tập thực hành.",
 };
 
 export const viewport: Viewport = {

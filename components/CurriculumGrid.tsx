@@ -66,7 +66,7 @@ export default function CurriculumGrid() {
                   >
                     <div className="flex items-center justify-between mb-2">
                       <span className="text-xs font-bold text-brand-600 bg-brand-50 px-2 py-0.5 rounded">
-                        Ngày {l.day}
+                        Bài {l.day}
                       </span>
                       {done && <span className="text-green-600 text-lg">✓</span>}
                     </div>
