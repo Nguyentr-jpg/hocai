@@ -37,7 +37,7 @@ export default async function LessonPage({
 
         <div className="mb-6">
           <div className="text-xs font-bold text-brand-600 mb-1">
-            {lesson.module} · Ngày {lesson.day}
+            {lesson.module} · Bài {lesson.day}
           </div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
             {lesson.title}
@@ -88,7 +88,7 @@ export default async function LessonPage({
               href={`/lesson/${prev.day}`}
               className="text-sm text-slate-600 hover:text-brand-600"
             >
-              ← Ngày {prev.day}: {prev.title}
+              ← Bài {prev.day}: {prev.title}
             </Link>
           ) : (
             <span />
@@ -98,7 +98,7 @@ export default async function LessonPage({
               href={`/lesson/${next.day}`}
               className="text-sm text-right text-brand-600 font-medium hover:underline"
             >
-              Ngày {next.day}: {next.title} →
+              Bài {next.day}: {next.title} →
             </Link>
           ) : (
             <Link

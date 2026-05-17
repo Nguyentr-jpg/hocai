@@ -8,12 +8,13 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
         <section className="text-center mb-8">
           <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight">
-            Học AI trong{" "}
-            <span className="text-brand-600">30 ngày</span>
+            Học AI từ cơ bản,{" "}
+            <span className="text-brand-600">theo nhịp của bạn</span>
           </h1>
           <p className="mt-3 text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">
-            Mỗi ngày 30 phút. Video minh họa, trắc nghiệm và bài tập thực hành.
-            Học mọi lúc, mọi nơi - trên máy tính hoặc điện thoại.
+            30 bài học đầu tiên đã sẵn sàng. Mỗi bài 30 phút - học khi nào bạn
+            thích, không cần ép phải xong trong 30 ngày. Sẽ có thêm bài mới
+            được bổ sung dần.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2 text-xs text-slate-500">
             <span className="bg-white border border-slate-200 px-3 py-1 rounded-full">
@@ -26,7 +27,7 @@ export default function HomePage() {
               💻 30 bài thực hành
             </span>
             <span className="bg-white border border-slate-200 px-3 py-1 rounded-full">
-              📱 Responsive
+              🐢 Học tự do, không đặt deadline
             </span>
           </div>
         </section>

@@ -8,7 +8,7 @@ export default function Header() {
           <span className="text-xl">🤖</span>
           <span className="font-bold text-slate-900">HọcAI</span>
           <span className="hidden sm:inline text-xs text-slate-500">
-            · 30 ngày
+            · Lộ trình AI
           </span>
         </Link>
         <nav className="flex items-center gap-4 text-sm">

@@ -26,7 +26,7 @@ export const curriculum: Lesson[] = [
   {
     day: 1,
     title: "AI là gì? Tổng quan & lịch sử",
-    module: "Tuần 1 - Nhập môn AI",
+    module: "Phần 1 - Nhập môn AI",
     duration: 30,
     videoId: "ad79nYk2keg",
     objectives: [
@@ -90,7 +90,7 @@ Trí tuệ nhân tạo (Artificial Intelligence) là lĩnh vực khoa học máy
   {
     day: 2,
     title: "Các loại Machine Learning",
-    module: "Tuần 1 - Nhập môn AI",
+    module: "Phần 1 - Nhập môn AI",
     duration: 30,
     videoId: "ukzFI9rgwfU",
     objectives: [
@@ -146,7 +146,7 @@ Trí tuệ nhân tạo (Artificial Intelligence) là lĩnh vực khoa học máy
   {
     day: 3,
     title: "Toán cho ML: Đại số tuyến tính cơ bản",
-    module: "Tuần 1 - Nhập môn AI",
+    module: "Phần 1 - Nhập môn AI",
     duration: 30,
     videoId: "fNk_zzaMoSs",
     objectives: [
@@ -204,7 +204,7 @@ Tích vô hướng đo độ tương đồng giữa 2 vector. Đây chính là c
   {
     day: 4,
     title: "Xác suất & Thống kê cho ML",
-    module: "Tuần 1 - Nhập môn AI",
+    module: "Phần 1 - Nhập môn AI",
     duration: 30,
     videoId: "sEte4hXEgJ8",
     objectives: [
@@ -264,7 +264,7 @@ Rất nhiều hiện tượng tự nhiên tuân theo phân phối này.
   {
     day: 5,
     title: "Quy trình một dự án ML thực tế",
-    module: "Tuần 1 - Nhập môn AI",
+    module: "Phần 1 - Nhập môn AI",
     duration: 30,
     videoId: "nKW8Ndu7Mjw",
     objectives: [
@@ -328,7 +328,7 @@ Rất nhiều hiện tượng tự nhiên tuân theo phân phối này.
   {
     day: 6,
     title: "Python cho AI - Cú pháp cơ bản",
-    module: "Tuần 2 - Python & Dữ liệu",
+    module: "Phần 2 - Python & Dữ liệu",
     duration: 30,
     videoId: "kqtD5dpn9C8",
     objectives: [
@@ -399,7 +399,7 @@ for i in range(5):
   {
     day: 7,
     title: "NumPy - Tính toán số học hiệu năng cao",
-    module: "Tuần 2 - Python & Dữ liệu",
+    module: "Phần 2 - Python & Dữ liệu",
     duration: 30,
     videoId: "GB9ByFAIAH4",
     objectives: [
@@ -477,7 +477,7 @@ print(z)  # [-1.41, -0.71, 0, 0.71, 1.41]`,
   {
     day: 8,
     title: "Pandas - Xử lý dữ liệu bảng",
-    module: "Tuần 2 - Python & Dữ liệu",
+    module: "Phần 2 - Python & Dữ liệu",
     duration: 30,
     videoId: "vmEHCJofslg",
     objectives: [
@@ -553,7 +553,7 @@ sorted_df = df.sort_values("salary", ascending=False)`,
   {
     day: 9,
     title: "Trực quan hóa với Matplotlib & Seaborn",
-    module: "Tuần 2 - Python & Dữ liệu",
+    module: "Phần 2 - Python & Dữ liệu",
     duration: 30,
     videoId: "0P7QnIQDBJY",
     objectives: [
@@ -622,7 +622,7 @@ plt.show()`,
   {
     day: 10,
     title: "Tiền xử lý dữ liệu",
-    module: "Tuần 2 - Python & Dữ liệu",
+    module: "Phần 2 - Python & Dữ liệu",
     duration: 30,
     videoId: "GdsLRKjjKLw",
     objectives: [
@@ -692,7 +692,7 @@ df["age"] = StandardScaler().fit_transform(df[["age"]])`,
   {
     day: 11,
     title: "Linear Regression - Hồi quy tuyến tính",
-    module: "Tuần 3 - Học có giám sát",
+    module: "Phần 3 - Học có giám sát",
     duration: 30,
     videoId: "nk2CQITm_eo",
     objectives: [
@@ -776,7 +776,7 @@ print(model.predict([[100]]))  # ~4.3 tỷ`,
   {
     day: 12,
     title: "Logistic Regression - Phân loại nhị phân",
-    module: "Tuần 3 - Học có giám sát",
+    module: "Phần 3 - Học có giám sát",
     duration: 30,
     videoId: "yIYKR4sgzI8",
     objectives: [
@@ -854,7 +854,7 @@ print(model.score(Xte, yte))  # ~0.97`,
   {
     day: 13,
     title: "Decision Tree & Random Forest",
-    module: "Tuần 3 - Học có giám sát",
+    module: "Phần 3 - Học có giám sát",
     duration: 30,
     videoId: "_L39rN6gz7Y",
     objectives: [
@@ -935,7 +935,7 @@ print("DT:", dt.score(Xte, yte), "RF:", rf.score(Xte, yte))`,
   {
     day: 14,
     title: "K-Nearest Neighbors (KNN) & SVM",
-    module: "Tuần 3 - Học có giám sát",
+    module: "Phần 3 - Học có giám sát",
     duration: 30,
     videoId: "HVXime0nQeI",
     objectives: [
@@ -1015,7 +1015,7 @@ for k in [1, 3, 5, 7, 9]:
   {
     day: 15,
     title: "Overfitting, Regularization & Cross-validation",
-    module: "Tuần 3 - Học có giám sát",
+    module: "Phần 3 - Học có giám sát",
     duration: 30,
     videoId: "Q81RR3yKn30",
     objectives: [
@@ -1086,7 +1086,7 @@ print(scores.mean(), scores.std())`,
   {
     day: 16,
     title: "Học không giám sát: K-Means Clustering",
-    module: "Tuần 4 - Unsupervised & NN",
+    module: "Phần 4 - Unsupervised & NN",
     duration: 30,
     videoId: "4b5d3muPQmA",
     objectives: [
@@ -1163,7 +1163,7 @@ plt.show()`,
   {
     day: 17,
     title: "PCA - Giảm chiều dữ liệu",
-    module: "Tuần 4 - Unsupervised & NN",
+    module: "Phần 4 - Unsupervised & NN",
     duration: 30,
     videoId: "FgakZw6K1QQ",
     objectives: [
@@ -1241,7 +1241,7 @@ plt.show()`,
   {
     day: 18,
     title: "Mạng Nơ-ron Nhân tạo (ANN)",
-    module: "Tuần 4 - Unsupervised & NN",
+    module: "Phần 4 - Unsupervised & NN",
     duration: 30,
     videoId: "aircAruvnKk",
     objectives: [
@@ -1313,7 +1313,7 @@ print(mlp.score(Xte, yte))`,
   {
     day: 19,
     title: "Gradient Descent & Optimizers",
-    module: "Tuần 4 - Unsupervised & NN",
+    module: "Phần 4 - Unsupervised & NN",
     duration: 30,
     videoId: "sDv4f4s2SB8",
     objectives: [
@@ -1384,7 +1384,7 @@ for i in range(5):
   {
     day: 20,
     title: "Giới thiệu Deep Learning với PyTorch",
-    module: "Tuần 4 - Unsupervised & NN",
+    module: "Phần 4 - Unsupervised & NN",
     duration: 30,
     videoId: "Z_ikDlimN6A",
     objectives: [
@@ -1481,7 +1481,7 @@ for epoch in range(200):
   {
     day: 21,
     title: "CNN - Mạng nơ-ron tích chập",
-    module: "Tuần 5 - Deep Learning",
+    module: "Phần 5 - Deep Learning",
     duration: 30,
     videoId: "YRhxdVk_sIs",
     objectives: [
@@ -1567,7 +1567,7 @@ class CNN(nn.Module):
   {
     day: 22,
     title: "Transfer Learning & Pretrained Models",
-    module: "Tuần 5 - Deep Learning",
+    module: "Phần 5 - Deep Learning",
     duration: 30,
     videoId: "BqqfQnyjmgg",
     objectives: [
@@ -1641,7 +1641,7 @@ print("After:", new)`,
   {
     day: 23,
     title: "RNN & LSTM - Dữ liệu chuỗi",
-    module: "Tuần 5 - Deep Learning",
+    module: "Phần 5 - Deep Learning",
     duration: 30,
     videoId: "YCzL96nL7j0",
     objectives: [
@@ -1718,7 +1718,7 @@ X = X.reshape(-1, window, 1)`,
   {
     day: 24,
     title: "Word Embeddings (Word2Vec, GloVe)",
-    module: "Tuần 5 - Deep Learning",
+    module: "Phần 5 - Deep Learning",
     duration: 30,
     videoId: "viZrOnJclY0",
     objectives: [
@@ -1793,7 +1793,7 @@ print(cos(a,c))  # -0.27 - khác hướng
   {
     day: 25,
     title: "Transformer & cơ chế Attention",
-    module: "Tuần 5 - Deep Learning",
+    module: "Phần 5 - Deep Learning",
     duration: 30,
     videoId: "TQQlZhbC5ps",
     objectives: [
@@ -1872,7 +1872,7 @@ print(out)`,
   {
     day: 26,
     title: "Giới thiệu LLM & Prompt Engineering",
-    module: "Tuần 6 - Ứng dụng & LLM",
+    module: "Phần 6 - Ứng dụng & LLM",
     duration: 30,
     videoId: "zjkBMFhNj_g",
     objectives: [
@@ -1951,7 +1951,7 @@ Ví dụ tone: "Chúng tôi đánh giá cao thời gian bạn dành cho..."`,
   {
     day: 27,
     title: "RAG - Retrieval Augmented Generation",
-    module: "Tuần 6 - Ứng dụng & LLM",
+    module: "Phần 6 - Ứng dụng & LLM",
     duration: 30,
     videoId: "T-D1OfcDW1M",
     objectives: [
@@ -2032,7 +2032,7 @@ Ví dụ tone: "Chúng tôi đánh giá cao thời gian bạn dành cho..."`,
   {
     day: 28,
     title: "AI Agents & Tool Use",
-    module: "Tuần 6 - Ứng dụng & LLM",
+    module: "Phần 6 - Ứng dụng & LLM",
     duration: 30,
     videoId: "F8NKVhkZZWI",
     objectives: [
@@ -2113,7 +2113,7 @@ Vòng lặp: đọc → check → propose → confirm → send.`,
   {
     day: 29,
     title: "Triển khai mô hình AI lên Production",
-    module: "Tuần 6 - Ứng dụng & LLM",
+    module: "Phần 6 - Ứng dụng & LLM",
     duration: 30,
     videoId: "h5wLuVDr0oc",
     objectives: [
@@ -2203,7 +2203,7 @@ def predict(r: Req):
   {
     day: 30,
     title: "Dự án Capstone & Lộ trình tiếp theo",
-    module: "Tuần 6 - Ứng dụng & LLM",
+    module: "Phần 6 - Ứng dụng & LLM",
     duration: 30,
     videoId: "5NgNicANyqM",
     objectives: [
@@ -2211,7 +2211,9 @@ def predict(r: Req):
       "Biết các nguồn học tiếp",
       "Định hướng nghề AI",
     ],
-    content: `## Chúc mừng - 30 ngày hoàn thành! 🎉
+    content: `## Chúc mừng - bạn đã hoàn thành 30 bài đầu tiên! 🎉
+
+Không quan trọng bạn học trong 30 ngày, 3 tháng hay 1 năm - quan trọng là bạn đã đi hết chặng nền tảng. Lộ trình sẽ tiếp tục mở rộng với các bài nâng cao trong các bản cập nhật sau.
 
 ### Dự án Capstone (chọn 1)
 1. **Chatbot RAG** trên tài liệu của bạn

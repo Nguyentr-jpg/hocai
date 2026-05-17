@@ -11,7 +11,7 @@ export default function ProgressBar({
   return (
     <div>
       <div className="flex justify-between text-sm text-slate-600 mb-1">
-        <span>Tiến độ học</span>
+        <span>Tiến độ học (học theo nhịp của bạn)</span>
         <span className="font-semibold">
           {value}/{max} bài · {pct}%
         </span>
