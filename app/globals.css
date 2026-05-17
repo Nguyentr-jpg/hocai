@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.prose-custom h2 {
+  @apply text-xl sm:text-2xl font-bold mt-6 mb-3 text-slate-900;
+}
+.prose-custom h3 {
+  @apply text-lg font-semibold mt-4 mb-2 text-slate-800;
+}
+.prose-custom p {
+  @apply mb-3 text-slate-700 leading-relaxed;
+}
+.prose-custom ul {
+  @apply list-disc pl-6 mb-3 text-slate-700 space-y-1;
+}
+.prose-custom code {
+  @apply bg-slate-100 px-1.5 py-0.5 rounded text-sm font-mono text-pink-700;
+}
+.prose-custom pre {
+  @apply bg-slate-900 text-slate-100 p-4 rounded-lg overflow-x-auto text-sm mb-3;
+}
+.prose-custom pre code {
+  @apply bg-transparent text-slate-100 p-0;
+}
